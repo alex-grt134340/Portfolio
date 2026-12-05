@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Projet de soutenance - Goret Alexandra</title>
+    <meta name="robots" content="noindex, nofollow">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Anti-Flash Blanc & Anti-Flash Langue -->
+    <script>
+        (function () {
+            var savedTheme = localStorage.getItem('theme');
+            if (savedTheme === 'dark') {
+                document.documentElement.classList.add('dark-theme');
+            }
+
+            var savedLang = localStorage.getItem('lang') || 'fr';
+            document.documentElement.lang = savedLang;
+
+            if (savedLang === 'en') {
+                document.documentElement.classList.add('i18n-loading');
+            }
+        })();
+    </script>
+</head>
+
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="profile-pic-wrapper">
+                <img src="assets/images/photo.jpg" alt="Alexandra Goret" width="180" height="180" class="profile-pic">
+            </div>
+            <div class="header-text">
+                <h1>Goret Alexandra</h1>
+                <p class="description" data-i18n="hero-title">Étudiante en développement de jeux vidéo</p>
+            </div>
+            <a href="documents/CV_Goret_Alexandra.pdf" class="cv-button" target="_blank" rel="noopener noreferrer"
+                data-i18n="cv-button">
+                Télécharger mon CV
+            </a>
+        </div>
+    </header>
+
+    <nav class="navigation">
+        <a href="index.html" data-i18n="nav-home">Accueil</a>
+        <a href="a-propos.html" data-i18n="nav-about">À propos de moi</a>
+        <a href="competences.html" data-i18n="nav-skills">Compétences</a>
+        <a href="projets.html" data-i18n="nav-projects">Projets</a>
+        <a href="contact.html" data-i18n="nav-contact">Contact</a>
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Changer de thème">
+            <span id="theme-icon">☀️</span>
+        </button>
+        <button id="lang-toggle" class="lang-toggle-btn" aria-label="Changer de langue">
+            <span id="lang-text">EN</span>
+        </button>
+    </nav>
+
+    <!-- BOÎTE PRINCIPALE DE PRÉSENTATION -->
+    <section>
+        <h2>Awaken Him</h2>
+        <div class="about-box">
+            <p class="highlight-text" data-i18n="ah-intro">Platformer die and retry fait en une semaine pour la gamejam Fantasia sur le thème "Entre deux".</p>
+            <p data-i18n="ah-overview">It is a platformer where we follow a young boy who has fallen into a coma. This game is a die-and-retry. He is caught between 
+                deep sleep and waking up. He tries to wake up by advancing from level to level. There are 3 levels in total. The player's health decreases over time 
+                and recharges when collecting medicine. To manage to wake up, he must find memories—he needs 4 of them to wake up. The levels can be a bit tricky; if
+                 you get stuck, don't hesitate to use the interact key to reveal invisible platforms, or wait a moment on certain platforms to trigger their movement.</p>
+            <ul class="tech-tags">
+                <li>Unity</li>
+                <li>C#</li>
+                <li>Visual Studio</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- MES CONTRIBUTIONS TECHNIQUES -->
+ <section>
+            <h3 data-i18n="ah-contrib-title">Contributions et briques techniques</h3>
+            <div class="contributions" style="display: flex; flex-direction: column; gap: 1.5rem;">
+
+                <!-- 1. Mise en place du gameplay des plateformes -->
+                <article class="contribution about-box">
+                    <h4 class="tech-accent" data-i18n="ah-feat-backend-title">Programmation des mécaniques de plateformes</h4>
+                    <p data-i18n="ah-feat-backend-desc">Développement de comportements interactifs pour dynamiser la progression.</p>
+                    <ul>
+                        <li data-i18n="ah-realisations-b1">Création de plateformes qui disparaissant en alternance à chaque saut du joueur.</li>
+                        <li data-i18n="ah-realisations-b2">Implémentation de plateformes invisibles révélées par la touche d'interaction.</li>
+                        <li data-i18n="ah-realisations-b3">Conception d'un thermomètre interactif se transformant en plateforme utilisable.</li>
+                    </ul>
+                </article>
+
+                <!-- 2. Level design -->
+                <article class="contribution about-box">
+                    <h4 class="tech-accent" data-i18n="ah-feat-matchmaking-title">Conception des 3 niveaux (Level Design)</h4>
+                    <p data-i18n="ah-feat-matchmaking-desc">Intégration des mécaniques de jeu et construction complète de l'expérience.</p>
+                    <ul>
+                        <li data-i18n="ah-realisations-m1">Agencement des plateformes et équilibrage de la difficulté sur les 3 niveaux.</li>
+                        <li data-i18n="ah-realisations-m2">Intégration des éléments à collecter (souvenirs, médicaments) et des décors.</li>
+                        <li data-i18n="ah-realisations-m3">Création d'énigmes environnementales pour accéder à certains souvenirs.</li>
+                    </ul>
+                </article>
+
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

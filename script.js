@@ -91,12 +91,15 @@ const translations = {
         "project-portfolio-desc": "Création de mon portfolio personnel.",
         "project-destinyofgobo-desc": "Projet de jeu vidéo.",
         "project-projetdesoutenance-desc": "Projet de soutenance.",
+        "project-awakenhim-desc": "Projet de jeu réalisé avec Unity pour une Game Jam.",
+
         "project-project-date": "Septembre 2026 – en cours",
         "project-portfolio-date": "Juin 2026 – en cours",
         "project-afterimpact-date": "Janvier 2026 – Mai 2026",
         "project-tycoon-date": "Septembre 2025 – Décembre 2025",
         "project-athaza-date": "Janvier 2025 – Mai 2025",
         "project-dg-date": "Janvier 2024 – Mai 2024",
+        "project-awakenhim-date": "17 novembre 2026 – 25 novembre 2026",
 
         "contact-main-title": "Me contacter",
 
@@ -256,6 +259,21 @@ const translations = {
         "portfolio-feat-a11y-p3": "Lien de téléchargement du CV ouvert dans un nouvel onglet avec rel=\"noopener noreferrer\"",
         "portfolio-feat-a11y-caption": "Navigation et boutons du site",
 
+         // Projet Awaken Him
+        "ah-intro": "Jeu de plateforme « die-and-retry » réalisé en une semaine pour la Game Jam Fantasia sur le thème « Entre deux ».",
+        "ah-overview": "Dans ce jeu de plateforme exigeant (die-and-retry), nous suivons un jeune garçon plongé dans le coma, coincé entre le sommeil profond et le réveil. Pour s'en sortir, il doit traverser 3 niveaux. Sa santé diminue continuellement mais se recharge en récupérant des médicaments, et il doit retrouver 4 souvenirs pour parvenir à se réveiller. Si un passage semble bloqué, il faut utiliser la touche d'interaction pour révéler des plateformes invisibles ou patienter sur certaines d'entre elles pour déclencher leur mouvement.",
+        "ah-contrib-title": "Contributions et briques techniques",
+        "ah-feat-backend-title": "Programmation des mécaniques de plateformes",
+        "ah-feat-backend-desc": "Développement de comportements interactifs pour dynamiser la progression.",
+        "ah-realisations-b1": "Création de plateformes disparaissant en alternance à chaque saut du joueur.",
+        "ah-realisations-b2": "Implémentation de plateformes invisibles révélées par la touche d'interaction.",
+        "ah-realisations-b3": "Conception d'un thermomètre interactif se transformant en plateforme utilisable.",
+        "ah-feat-matchmaking-title": "Conception des 3 niveaux (Level Design)",
+        "ah-feat-matchmaking-desc": "Intégration des mécaniques de jeu et construction complète de l'expérience.",
+        "ah-realisations-m1": "Agencement des plateformes et équilibrage de la difficulté sur les 3 niveaux.",
+        "ah-realisations-m2": "Intégration des éléments à collecter (souvenirs, médicaments) et des décors.",
+        "ah-realisations-m3": "Création d'énigmes environnementales pour accéder à certains souvenirs.",
+
     },
     en: {
         "nav-home": "Home",
@@ -330,6 +348,7 @@ const translations = {
         "project-portfolio-desc": "Creation of my personal portfolio.",
         "project-destinyofgobo-desc": "Video game project.",
         "project-projetdesoutenance-desc": "Defense project.",
+        "project-awakenhim-desc": "Game project built with Unity for a Game Jam.",
 
         "project-project-date": "September 2026 – ongoing",
         "project-portfolio-date": "June 2026 – ongoing",
@@ -337,6 +356,7 @@ const translations = {
         "project-tycoon-date": "September 2025 – December 2025",
         "project-athaza-date": "January 2025 – May 2025",
         "project-dg-date": "January 2024 – May 2024",
+        "project-awakenhim-date": "November 17, 2026 – November 25, 2026",
 
         "contact-main-title": "Contact Me",
 
@@ -495,6 +515,21 @@ const translations = {
         "portfolio-feat-a11y-p2": "width and height set on the profile photo to prevent layout shifts",
         "portfolio-feat-a11y-p3": "Résumé download link opens in a new tab with rel=\"noopener noreferrer\"",
         "portfolio-feat-a11y-caption": "Site navigation and buttons",
+
+        // Awaken Him Project
+        "ah-intro": "A die-and-retry platformer created in one week for the Fantasia Game Jam on the theme \"In Between\".",
+        "ah-overview": "In this challenging die-and-retry platformer, we follow a young boy who has fallen into a coma, caught between deep sleep and waking up. To escape, he must progress through 3 levels. His health decreases over time and recharges by collecting medicine, and he must find 4 memories to finally wake up. If a path seems blocked, use the interact key to reveal invisible platforms or wait a moment on certain platforms to trigger their movement.",
+        "ah-contrib-title": "Contributions & Technical Features",
+        "ah-feat-backend-title": "Platform Mechanics Programming",
+        "ah-feat-backend-desc": "Development of interactive behaviors to make progression more dynamic.",
+        "ah-realisations-b1": "Created platforms that alternate between appearing and disappearing with each player jump.",
+        "ah-realisations-b2": "Implemented invisible platforms revealed using the interact key.",
+        "ah-realisations-b3": "Designed an interactive thermometer that transforms into a usable platform.",
+        "ah-feat-matchmaking-title": "3-Level Design (Level Design)",
+        "ah-feat-matchmaking-desc": "Integration of gameplay mechanics and full construction of the player experience.",
+        "ah-realisations-m1": "Arranged platforms and balanced difficulty across all 3 levels.",
+        "ah-realisations-m2": "Integrated collectibles (memories, medicine) and environmental visuals.",
+        "ah-realisations-m3": "Created environmental puzzles to reach specific memories.",
     }
 };
 
