@@ -93,6 +93,7 @@ const translations = {
         "project-projetdesoutenance-desc": "Projet de soutenance.",
         "project-awakenhim-desc": "Projet de jeu réalisé avec Unity pour une Game Jam.",
         "project-rythme-desc": "Projet de jeu vidéo réalisé avec Unity et FMOD.",
+        "puissance-4-desc": "Projet de jeu vidéo réalisé avec Unity.",
 
         "project-project-date": "Septembre 2026 – en cours",
         "project-portfolio-date": "Juin 2026 – en cours",
@@ -102,6 +103,7 @@ const translations = {
         "project-dg-date": "Janvier 2024 – Mai 2024",
         "project-awakenhim-date": "17 novembre 2026 – 25 novembre 2026",
         "project-rythme-date": "1 semaine",
+        "puissance-4-date": "1 semaine",
 
         "contact-main-title": "Me contacter",
 
@@ -300,6 +302,30 @@ const translations = {
         "proj-feat-flow-p3": "Suspension synchronisée du mouvement, du spawn et de la lecture FMOD lors de l'ouverture du menu pause",
         "proj-feat-flow-caption": "Gestion du flux de jeu et de la pause",
 
+        // Projet Puissance 4
+        "p4-intro": "Jeu de Puissance 4 développé sur Unity avec IA Minimax et rendu 2D / 3D.",
+        "p4-overview": "Le joueur peut affronter un autre joueur, défier une IA à différents niveaux de difficulté ou observer deux IA s'affronter sur une grille de 6 lignes par 7 colonnes, avec passage instantané entre l'affichage 2D et l'environnement 3D.",
+        "p4-itch-btn": "Jouer / Voir sur itch.io",
+        "p4-contrib-title": "Mes Réalisations Techniques",
+        "p4-feat-ai-title": "Moteur de jeu et IA Minimax",
+        "p4-feat-ai-desc": "Implémentation de la logique de partie, de la détection des alignements et de l'algorithme de décision de l'IA.",
+        "p4-feat-ai-p1": "Algorithme Minimax avec élagage alpha-bêta, ordre d'exploration centré et profondeur adaptée à la difficulté (Facile, Moyen, Difficile)",
+        "p4-feat-ai-p2": "Fonction d'évaluation statique valorisant la colonne centrale, les alignements potentiels et le blocage des menaces adverses",
+        "p4-feat-ai-p3": "Détection des victoires horizontales, verticales et diagonales, gestion du match nul et modes Joueur vs Joueur, Joueur vs IA et IA vs IA",
+        "p4-feat-ai-caption": "Partie en cours et logique d'alignement",
+        "p4-feat-render-title": "Double rendu 2D / 3D et interactions",
+        "p4-feat-render-desc": "Synchronisation d'une grille UI 2D et d'une grille 3D générée dynamiquement avec interaction directe au clic.",
+        "p4-feat-render-p1": "Génération procédurale des cubes 3D (6x7) avec espacement configurable et gestion du clic via IPointerClickHandler",
+        "p4-feat-render-p2": "Mise à jour simultanée des cases 2D et 3D, suivi du tour actif et mise en surbrillance de la ligne gagnante",
+        "p4-feat-render-p3": "Bascule à la volée entre le monde 3D et la grille 2D, ainsi que sélection de colonne via l'index d'élément UI",
+        "p4-feat-render-caption": "Synchronisation visuelle 2D / 3D et victoire",
+        "p4-feat-settings-title": "Paramétrage des modes et difficultés",
+        "p4-feat-settings-desc": "Utilisation d'un ScriptableObject pour séparer la configuration de la partie de la logique d'exécution.",
+        "p4-feat-settings-p1": "Asset GameSettings définissant le mode de jeu (PlayerVsPlayer, PlayerVsAI, AIvsAI) et la difficulté (Easy, Medium, Hard)",
+        "p4-feat-settings-p2": "Profondeur de recherche ajustée dynamiquement (2, 4 ou 6 coups d'avance) selon le niveau sélectionné",
+        "p4-feat-settings-p3": "Délai de réflexion de l'IA géré par coroutine et retour au menu principal via le chargement de scène",
+        "p4-feat-settings-caption": "Configuration des modes et niveaux de difficulté",
+
     },
     en: {
         "nav-home": "Home",
@@ -376,6 +402,7 @@ const translations = {
         "project-projetdesoutenance-desc": "Defense project.",
         "project-awakenhim-desc": "Game project built with Unity for a Game Jam.",
         "project-rythme-desc": "Video game project made with Unity and FMOD.",
+        "puissance-4-desc": "Video game project made with Unity.",
 
         "project-project-date": "September 2026 – ongoing",
         "project-portfolio-date": "June 2026 – ongoing",
@@ -385,6 +412,7 @@ const translations = {
         "project-dg-date": "January 2024 – May 2024",
         "project-awakenhim-date": "November 17, 2026 – November 25, 2026",
         "project-rythme-date": "1 week",
+        "puissance-4-date": "1 week",
 
         "contact-main-title": "Contact Me",
 
@@ -582,6 +610,30 @@ const translations = {
         "proj-feat-flow-p2": "Periodic note spawning (Spwaner) based on the configured interval and active difficulty level",
         "proj-feat-flow-p3": "Synchronized suspension of note movement, spawning, and FMOD playback when opening the pause menu",
         "proj-feat-flow-caption": "Game flow and pause management",
+
+        // Connect Four Project
+        "p4-intro": "Connect Four game developed in Unity with Minimax AI and 2D / 3D rendering.",
+        "p4-overview": "Players can face another player, challenge an AI across multiple difficulty levels, or watch two AIs compete on a 6x7 grid, with instant switching between the 2D view and the 3D environment.",
+        "p4-itch-btn": "Play / View on itch.io",
+        "p4-contrib-title": "Technical Contributions",
+        "p4-feat-ai-title": "Game Engine and Minimax AI",
+        "p4-feat-ai-desc": "Implementation of match logic, line detection, and the AI decision algorithm.",
+        "p4-feat-ai-p1": "Minimax algorithm with alpha-beta pruning, center-first search order, and depth scaled by difficulty (Easy, Medium, Hard)",
+        "p4-feat-ai-p2": "Static evaluation function rewarding the center column, potential lines, and blocking opponent threats",
+        "p4-feat-ai-p3": "Horizontal, vertical, and diagonal win detection, draw handling, and Player vs Player, Player vs AI, and AI vs AI modes",
+        "p4-feat-ai-caption": "Match in progress and alignment logic",
+        "p4-feat-render-title": "Dual 2D / 3D Rendering and Interactions",
+        "p4-feat-render-desc": "Synchronization of a 2D UI grid and a dynamically generated 3D grid with direct click interaction.",
+        "p4-feat-render-p1": "Procedural 3D cube generation (6x7) with configurable spacing and click handling via IPointerClickHandler",
+        "p4-feat-render-p2": "Simultaneous updates of 2D and 3D cells, active turn tracking, and winning line highlighting",
+        "p4-feat-render-p3": "On-the-fly switching between the 3D world and the 2D grid, plus column selection via UI sibling index",
+        "p4-feat-render-caption": "2D / 3D visual sync and win state",
+        "p4-feat-settings-title": "Mode and Difficulty Configuration",
+        "p4-feat-settings-desc": "Use of a ScriptableObject to separate match configuration from execution logic.",
+        "p4-feat-settings-p1": "GameSettings asset defining game mode (PlayerVsPlayer, PlayerVsAI, AIvsAI) and difficulty (Easy, Medium, Hard)",
+        "p4-feat-settings-p2": "Search depth dynamically adjusted (2, 4, or 6 plies ahead) based on the selected difficulty",
+        "p4-feat-settings-p3": "AI thinking delay handled via coroutine and return to main menu through scene loading",
+        "p4-feat-settings-caption": "Game modes and difficulty settings",
     }
 };
 

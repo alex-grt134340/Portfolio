@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Puissance 4 - Goret Alexandra</title>
+    <meta name="robots" content="noindex, nofollow">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Anti-Flash Blanc & Anti-Flash Langue -->
+    <script>
+        (function () {
+            var savedTheme = localStorage.getItem('theme');
+            if (savedTheme === 'dark') {
+                document.documentElement.classList.add('dark-theme');
+            }
+
+            var savedLang = localStorage.getItem('lang') || 'fr';
+            document.documentElement.lang = savedLang;
+
+            if (savedLang === 'en') {
+                document.documentElement.classList.add('i18n-loading');
+            }
+        })();
+    </script>
+</head>
+
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="profile-pic-wrapper">
+                <img src="assets/images/photo.jpg" alt="Alexandra Goret" width="180" height="180" class="profile-pic">
+            </div>
+            <div class="header-text">
+                <h1>Goret Alexandra</h1>
+                <p class="description" data-i18n="hero-title">Étudiante en développement de jeux vidéo</p>
+            </div>
+            <a href="documents/CV_Goret_Alexandra.pdf" class="cv-button" target="_blank" rel="noopener noreferrer"
+                data-i18n="cv-button">
+                Télécharger mon CV
+            </a>
+        </div>
+    </header>
+
+    <nav class="navigation">
+        <a href="index.html" data-i18n="nav-home">Accueil</a>
+        <a href="a-propos.html" data-i18n="nav-about">À propos de moi</a>
+        <a href="competences.html" data-i18n="nav-skills">Compétences</a>
+        <a href="projets.html" data-i18n="nav-projects">Projets</a>
+        <a href="contact.html" data-i18n="nav-contact">Contact</a>
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Changer de thème">
+            <span id="theme-icon">☀️</span>
+        </button>
+        <button id="lang-toggle" class="lang-toggle-btn" aria-label="Changer de langue">
+            <span id="lang-text">EN</span>
+        </button>
+    </nav>
+
+    <section>
+        <h2>Puissance 4</h2>
+
+        <!-- BOÎTE PRINCIPALE DE PRÉSENTATION -->
+        <div class="about-box">
+            <p class="highlight-text" data-i18n="p4-intro">
+                Jeu de Puissance 4 développé sur Unity avec IA Minimax et rendu 2D / 3D.
+            </p>
+            <p data-i18n="p4-overview">
+                Le joueur peut affronter un autre joueur, défier une IA à différents niveaux de difficulté ou observer
+                deux IA s'affronter sur une grille de 6 lignes par 7 colonnes, avec passage instantané entre l'affichage
+                2D et l'environnement 3D.
+            </p>
+
+            <ul class="tech-tags">
+                <li>Unity</li>
+                <li>C#</li>
+                <li>Minimax / Alpha-Bêta</li>
+                <li>UI / 3D</li>
+            </ul>
+
+            <!-- CARROUSEL / GALERIE D'IMAGES DÉFILANTES -->
+            <div class="gallery-carousel">
+                <div class="carousel-track">
+                    <img src="assets/images/Puissance4/Capture1.png" alt="Capture Puissance 4 1" width="600"
+                        height="338">
+                    <img src="assets/images/Puissance4/Capture2.png" alt="Capture Puissance 4 2" width="600"
+                        height="338">
+                    <img src="assets/images/Puissance4/Capture3.png" alt="Capture Puissance 4 3" width="600"
+                        height="338">
+                    <img src="assets/images/Puissance4/Capture4.png" alt="Capture Puissance 4 4" width="600"
+                        height="338">
+                </div>
+            </div>
+
+            <!-- BOUTON D'ACTION ITCH.IO -->
+            <div class="project-links">
+                <a href="https://alex-grt.itch.io/puissance-4" target="_blank" rel="noopener noreferrer"
+                    class="cv-button project-btn" data-i18n="p4-itch-btn">
+                    Jouer / Voir sur itch.io
+                </a>
+            </div>
+        </div>
+
+        <!-- MES CONTRIBUTIONS TECHNIQUES -->
+        <h3 style="margin-top: 40px;" data-i18n="p4-contrib-title">Mes Réalisations Techniques</h3>
+
+        <div class="contributions">
+
+            <!-- ── 1. IA Minimax & Règles du jeu : image à droite ── -->
+            <article class="contribution">
+                <div class="contribution-text about-box">
+                    <h4 class="tech-accent" data-i18n="p4-feat-ai-title">Moteur de jeu et IA Minimax</h4>
+                    <p data-i18n="p4-feat-ai-desc">Implémentation de la logique de partie, de la détection des
+                        alignements et de l'algorithme de décision de l'IA.</p>
+                    <ul>
+                        <li data-i18n="p4-feat-ai-p1">Algorithme Minimax avec élagage alpha-bêta, ordre d'exploration
+                            centré et profondeur adaptée à la difficulté (Facile, Moyen, Difficile)</li>
+                        <li data-i18n="p4-feat-ai-p2">Fonction d'évaluation statique valorisant la colonne centrale,
+                            les alignements potentiels et le blocage des menaces adverses</li>
+                        <li data-i18n="p4-feat-ai-p3">Détection des victoires horizontales, verticales et diagonales,
+                            gestion du match nul et modes Joueur vs Joueur, Joueur vs IA et IA vs IA</li>
+                    </ul>
+                </div>
+                <figure class="contribution-media">
+                    <img src="assets/images/Puissance4/ai.png" alt="Capture du plateau et de la décision IA" loading="lazy">
+                    <figcaption data-i18n="p4-feat-ai-caption">Partie en cours et logique d'alignement</figcaption>
+                </figure>
+            </article>
+
+            <!-- ── 2. Affichage 2D / 3D & Interactions : image à gauche ── -->
+            <article class="contribution reverse">
+                <div class="contribution-text about-box">
+                    <h4 class="tech-accent" data-i18n="p4-feat-render-title">Double rendu 2D / 3D et interactions</h4>
+                    <p data-i18n="p4-feat-render-desc">Synchronisation d'une grille UI 2D et d'une grille 3D générée
+                        dynamiquement avec interaction directe au clic.</p>
+                    <ul>
+                        <li data-i18n="p4-feat-render-p1">Génération procédurale des cubes 3D (6x7) avec espacement
+                            configurable et gestion du clic via <code>IPointerClickHandler</code></li>
+                        <li data-i18n="p4-feat-render-p2">Mise à jour simultanée des cases 2D et 3D, suivi du tour
+                            actif et mise en surbrillance de la ligne gagnante</li>
+                        <li data-i18n="p4-feat-render-p3">Bascule à la volée entre le monde 3D et la grille 2D, ainsi
+                            que sélection de colonne via l'index d'élément UI</li>
+                    </ul>
+                </div>
+                <figure class="contribution-media">
+                    <img src="assets/images/Puissance4/render2d3d.png" alt="Capture des vues 2D et 3D" loading="lazy">
+                    <figcaption data-i18n="p4-feat-render-caption">Synchronisation visuelle 2D / 3D et victoire</figcaption>
+                </figure>
+            </article>
+
+            <!-- ── 3. Configuration via ScriptableObject : image à droite ── -->
+            <article class="contribution">
+                <div class="contribution-text about-box">
+                    <h4 class="tech-accent" data-i18n="p4-feat-settings-title">Paramétrage des modes et difficultés</h4>
+                    <p data-i18n="p4-feat-settings-desc">Utilisation d'un <code>ScriptableObject</code> pour séparer la
+                        configuration de la partie de la logique d'exécution.</p>
+                    <ul>
+                        <li data-i18n="p4-feat-settings-p1">Asset <code>GameSettings</code> définissant le mode de jeu
+                            (<code>PlayerVsPlayer</code>, <code>PlayerVsAI</code>, <code>AIvsAI</code>) et la
+                            difficulté (<code>Easy</code>, <code>Medium</code>, <code>Hard</code>)</li>
+                        <li data-i18n="p4-feat-settings-p2">Profondeur de recherche ajustée dynamiquement (2, 4 ou 6
+                            coups d'avance) selon le niveau sélectionné</li>
+                        <li data-i18n="p4-feat-settings-p3">Délai de réflexion de l'IA géré par coroutine et retour
+                            au menu principal via le chargement de scène</li>
+                    </ul>
+                </div>
+                <figure class="contribution-media">
+                    <img src="assets/images/Puissance4/settings.png" alt="Capture de la configuration de partie" loading="lazy">
+                    <figcaption data-i18n="p4-feat-settings-caption">Configuration des modes et niveaux de difficulté</figcaption>
+                </figure>
+            </article>
+
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
