@@ -92,6 +92,7 @@ const translations = {
         "project-destinyofgobo-desc": "Projet de jeu vidéo.",
         "project-projetdesoutenance-desc": "Projet de soutenance.",
         "project-awakenhim-desc": "Projet de jeu réalisé avec Unity pour une Game Jam.",
+        "project-rythme-desc": "Projet de jeu vidéo réalisé avec Unity et FMOD.",
 
         "project-project-date": "Septembre 2026 – en cours",
         "project-portfolio-date": "Juin 2026 – en cours",
@@ -100,6 +101,7 @@ const translations = {
         "project-athaza-date": "Janvier 2025 – Mai 2025",
         "project-dg-date": "Janvier 2024 – Mai 2024",
         "project-awakenhim-date": "17 novembre 2026 – 25 novembre 2026",
+        "project-rythme-date": "1 semaine",
 
         "contact-main-title": "Me contacter",
 
@@ -274,6 +276,30 @@ const translations = {
         "ah-realisations-m2": "Intégration des éléments à collecter (souvenirs, médicaments) et des décors.",
         "ah-realisations-m3": "Création d'énigmes environnementales pour accéder à certains souvenirs.",
 
+        // Projet Rythme & Audio
+        "proj-intro": "Jeu de rythme et d'audio adaptatif développé sur Unity avec FMOD.",
+        "proj-overview": "Le joueur déclenche des actions au rythme des pastilles colorées pour faire évoluer les scores par piste et moduler dynamiquement le mixage musical (basse, batterie, orgue, guitare et lead) selon la difficulté choisie et la précision de jeu.",
+        "proj-itch-btn": "Jouer / Voir sur itch.io",
+        "proj-contrib-title": "Mes Réalisations Techniques",
+        "proj-feat-score-title": "Gameplay rythmique et gestion des scores",
+        "proj-feat-score-desc": "Développement de la détection des frappes, de la progression des pastilles et de l'adaptation des lanes selon la difficulté.",
+        "proj-feat-score-p1": "Détection des pastilles (Bleue, Verte, Jaune, Rouge) dans la zone d'action via triggers et Input System",
+        "proj-feat-score-p2": "Gain de points (+10) en cas de frappe réussie, pénalité (-10) et feedback visuel en cas d'erreur ou de sortie de zone",
+        "proj-feat-score-p3": "Affichage des scores, activation des limites et des couleurs selon les modes Facile, Moyen et Difficile",
+        "proj-feat-score-caption": "Détection des pastilles et suivi des scores",
+        "proj-feat-audio-title": "Audio adaptatif avec FMOD",
+        "proj-feat-audio-desc": "Intégration d'événements FMOD pilotés en temps réel par les scores du joueur pour faire évoluer les couches musicales.",
+        "proj-feat-audio-p1": "Gestion de plusieurs variantes par instrument (Basse, Batterie, Orgue, Guitare) ainsi que de la piste Lead et des bruitages de clic",
+        "proj-feat-audio-p2": "Ajustement dynamique des volumes selon des paliers de score (0–250, 251–500, 501–750, 751–1000)",
+        "proj-feat-audio-p3": "Déclenchement de la piste Lead lorsque les scores actifs atteignent le score maximum, et détection de fin de partie à l'arrêt de la piste",
+        "proj-feat-audio-caption": "Mixage musical réactif et écran de victoire",
+        "proj-feat-flow-title": "Apparition des pastilles et gestion de la pause",
+        "proj-feat-flow-desc": "Architecture centralisée gérant l'instanciation rythmée des éléments, l'état global de la partie et la mise en pause.",
+        "proj-feat-flow-p1": "Singleton GameManager conservé entre les scènes pour centraliser scores, entrées, listes et état de victoire",
+        "proj-feat-flow-p2": "Génération périodique des pastilles (Spwaner) selon l'intervalle défini et le niveau de difficulté actif",
+        "proj-feat-flow-p3": "Suspension synchronisée du mouvement, du spawn et de la lecture FMOD lors de l'ouverture du menu pause",
+        "proj-feat-flow-caption": "Gestion du flux de jeu et de la pause",
+
     },
     en: {
         "nav-home": "Home",
@@ -349,6 +375,7 @@ const translations = {
         "project-destinyofgobo-desc": "Video game project.",
         "project-projetdesoutenance-desc": "Defense project.",
         "project-awakenhim-desc": "Game project built with Unity for a Game Jam.",
+        "project-rythme-desc": "Video game project made with Unity and FMOD.",
 
         "project-project-date": "September 2026 – ongoing",
         "project-portfolio-date": "June 2026 – ongoing",
@@ -357,6 +384,7 @@ const translations = {
         "project-athaza-date": "January 2025 – May 2025",
         "project-dg-date": "January 2024 – May 2024",
         "project-awakenhim-date": "November 17, 2026 – November 25, 2026",
+        "project-rythme-date": "1 week",
 
         "contact-main-title": "Contact Me",
 
@@ -530,6 +558,30 @@ const translations = {
         "ah-realisations-m1": "Arranged platforms and balanced difficulty across all 3 levels.",
         "ah-realisations-m2": "Integrated collectibles (memories, medicine) and environmental visuals.",
         "ah-realisations-m3": "Created environmental puzzles to reach specific memories.",
+
+        // Rhythm & Audio Project
+        "proj-intro": "Rhythm and adaptive audio game developed in Unity with FMOD.",
+        "proj-overview": "The player triggers actions in time with colored notes to build scores per track and dynamically modulate the musical mix (bass, drums, organ, guitar, and lead) based on the selected difficulty and accuracy.",
+        "proj-itch-btn": "Play / View on itch.io",
+        "proj-contrib-title": "Technical Contributions",
+        "proj-feat-score-title": "Rhythm Gameplay and Score Management",
+        "proj-feat-score-desc": "Development of hit detection, note movement, and lane adaptation according to difficulty.",
+        "proj-feat-score-p1": "Detection of notes (Blue, Green, Yellow, Red) in the hit zone using triggers and the Input System",
+        "proj-feat-score-p2": "+10 points on successful hits, -10 penalty and visual feedback on misses or when notes exit the zone",
+        "proj-feat-score-p3": "Score display, lane limits, and color activation across Easy, Medium, and Hard modes",
+        "proj-feat-score-caption": "Note detection and score tracking",
+        "proj-feat-audio-title": "Adaptive Audio with FMOD",
+        "proj-feat-audio-desc": "Integration of FMOD events driven in real time by player scores to evolve musical layers.",
+        "proj-feat-audio-p1": "Management of multiple variations per instrument (Bass, Drums, Organ, Guitar) along with the Lead track and click sound effects",
+        "proj-feat-audio-p2": "Dynamic volume adjustments across score tiers (0–250, 251–500, 501–750, 751–1000)",
+        "proj-feat-audio-p3": "Lead track activation when active scores reach maximum score, and end-of-game detection when the track stops",
+        "proj-feat-audio-caption": "Reactive music mix and victory screen",
+        "proj-feat-flow-title": "Note Spawning and Pause Management",
+        "proj-feat-flow-desc": "Centralized architecture handling timed spawning, global game state, and pausing.",
+        "proj-feat-flow-p1": "GameManager singleton persisted across scenes to centralize scores, inputs, object lists, and victory state",
+        "proj-feat-flow-p2": "Periodic note spawning (Spwaner) based on the configured interval and active difficulty level",
+        "proj-feat-flow-p3": "Synchronized suspension of note movement, spawning, and FMOD playback when opening the pause menu",
+        "proj-feat-flow-caption": "Game flow and pause management",
     }
 };
 

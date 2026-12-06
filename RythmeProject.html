@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Projet Rythme & Audio - Goret Alexandra</title>
+    <meta name="robots" content="noindex, nofollow">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Anti-Flash Blanc & Anti-Flash Langue -->
+    <script>
+        (function () {
+            var savedTheme = localStorage.getItem('theme');
+            if (savedTheme === 'dark') {
+                document.documentElement.classList.add('dark-theme');
+            }
+
+            var savedLang = localStorage.getItem('lang') || 'fr';
+            document.documentElement.lang = savedLang;
+
+            if (savedLang === 'en') {
+                document.documentElement.classList.add('i18n-loading');
+            }
+        })();
+    </script>
+</head>
+
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="profile-pic-wrapper">
+                <img src="assets/images/photo.jpg" alt="Alexandra Goret" width="180" height="180" class="profile-pic">
+            </div>
+            <div class="header-text">
+                <h1>Goret Alexandra</h1>
+                <p class="description" data-i18n="hero-title">Étudiante en développement de jeux vidéo</p>
+            </div>
+            <a href="documents/CV_Goret_Alexandra.pdf" class="cv-button" target="_blank" rel="noopener noreferrer"
+                data-i18n="cv-button">
+                Télécharger mon CV
+            </a>
+        </div>
+    </header>
+
+    <nav class="navigation">
+        <a href="index.html" data-i18n="nav-home">Accueil</a>
+        <a href="a-propos.html" data-i18n="nav-about">À propos de moi</a>
+        <a href="competences.html" data-i18n="nav-skills">Compétences</a>
+        <a href="projets.html" data-i18n="nav-projects">Projets</a>
+        <a href="contact.html" data-i18n="nav-contact">Contact</a>
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Changer de thème">
+            <span id="theme-icon">☀️</span>
+        </button>
+        <button id="lang-toggle" class="lang-toggle-btn" aria-label="Changer de langue">
+            <span id="lang-text">EN</span>
+        </button>
+    </nav>
+
+    <section>
+        <h2>Rythme Project</h2>
+
+        <!-- BOÎTE PRINCIPALE DE PRÉSENTATION -->
+        <div class="about-box">
+            <p class="highlight-text" data-i18n="proj-intro">
+                Jeu de rythme et d'audio adaptatif développé sur Unity avec FMOD.
+            </p>
+            <p data-i18n="proj-overview">
+                Le joueur déclenche des actions au rythme des pastilles colorées pour faire évoluer les scores par
+                piste et moduler dynamiquement le mixage musical (basse, batterie, orgue, guitare et lead) selon la
+                difficulté choisie et la précision de jeu.
+            </p>
+
+            <ul class="tech-tags">
+                <li>Unity</li>
+                <li>C#</li>
+                <li>FMOD</li>
+                <li>New Input System</li>
+            </ul>
+
+            <!-- CARROUSEL / GALERIE D'IMAGES DÉFILANTES -->
+            <div class="gallery-carousel">
+                <div class="carousel-track">
+                    <img src="assets/images/RythmeProject/2.png" alt="Capture du jeu 1" width="600"
+                        height="338">
+                    <img src="assets/images/RythmeProject/3.png" alt="Capture du jeu 2" width="600"
+                        height="338">
+                    <img src="assets/images/RythmeProject/1.png" alt="Capture du jeu 3" width="600"
+                        height="338">
+                </div>
+            </div>
+
+            <!-- BOUTON D'ACTION ITCH.IO -->
+            <div class="project-links">
+                <a href="https://alex-grt.itch.io/votre-projet" target="_blank" rel="noopener noreferrer"
+                    class="cv-button project-btn" data-i18n="proj-itch-btn">
+                    Jouer / Voir sur itch.io
+                </a>
+            </div>
+        </div>
+
+        <!-- MES CONTRIBUTIONS TECHNIQUES -->
+        <h3 style="margin-top: 40px;" data-i18n="proj-contrib-title">Mes Réalisations Techniques</h3>
+
+        <div class="contributions">
+
+            <!-- ── 1. Gameplay & Score : image à droite ── -->
+            <article class="contribution">
+                <div class="contribution-text about-box">
+                    <h4 class="tech-accent" data-i18n="proj-feat-score-title">Gameplay rythmique et gestion des scores</h4>
+                    <p data-i18n="proj-feat-score-desc">Développement de la détection des frappes, de la progression des
+                        pastilles et de l'adaptation des lanes selon la difficulté.</p>
+                    <ul>
+                        <li data-i18n="proj-feat-score-p1">Détection des pastilles (Bleue, Verte, Jaune, Rouge) dans la
+                            zone d'action via triggers et Input System</li>
+                        <li data-i18n="proj-feat-score-p2">Gain de points (+10) en cas de frappe réussie, pénalité
+                            (-10) et feedback visuel en cas d'erreur ou de sortie de zone</li>
+                        <li data-i18n="proj-feat-score-p3">Affichage des scores, activation des limites et des couleurs
+                            selon les modes Facile, Moyen et Difficile</li>
+                    </ul>
+                </div>
+                <figure class="contribution-media">
+                    <img src="assets/images/RythmeProject/4.png" alt="Capture du système de score et pastilles" loading="lazy">
+                    <figcaption data-i18n="proj-feat-score-caption">Détection des pastilles et suivi des scores</figcaption>
+                </figure>
+            </article>
+
+            <!-- ── 2. Audio dynamique FMOD : image à gauche ── -->
+            <article class="contribution reverse">
+                <div class="contribution-text about-box">
+                    <h4 class="tech-accent" data-i18n="proj-feat-audio-title">Audio adaptatif avec FMOD</h4>
+                    <p data-i18n="proj-feat-audio-desc">Intégration d'événements FMOD pilotés en temps réel par les
+                        scores du joueur pour faire évoluer les couches musicales.</p>
+                    <ul>
+                        <li data-i18n="proj-feat-audio-p1">Gestion de plusieurs variantes par instrument (Basse, Batterie,
+                            Orgue, Guitare) ainsi que de la piste Lead et des bruitages de clic</li>
+                        <li data-i18n="proj-feat-audio-p2">Ajustement dynamique des volumes selon des paliers de score
+                            (0–250, 251–500, 501–750, 751–1000)</li>
+                        <li data-i18n="proj-feat-audio-p3">Déclenchement de la piste Lead lorsque les scores actifs
+                            atteignent le score maximum, et détection de fin de partie à l'arrêt de la piste</li>
+                    </ul>
+                </div>
+                <figure class="contribution-media">
+                    <img src="assets/images/RythmeProject/6.png" alt="Capture du mixage dynamique et fin de partie" loading="lazy">
+                    <figcaption data-i18n="proj-feat-audio-caption">Mixage musical réactif et écran de victoire</figcaption>
+                </figure>
+            </article>
+
+            <!-- ── 3. Spawn & États de jeu : image à droite ── -->
+            <article class="contribution">
+                <div class="contribution-text about-box">
+                    <h4 class="tech-accent" data-i18n="proj-feat-flow-title">Apparition des pastilles et gestion de la pause</h4>
+                    <p data-i18n="proj-feat-flow-desc">Architecture centralisée gérant l'instanciation rythmée des
+                        éléments, l'état global de la partie et la mise en pause.</p>
+                    <ul>
+                        <li data-i18n="proj-feat-flow-p1">Singleton <code>GameManager</code> conservé entre les scènes
+                            pour centraliser scores, entrées, listes et état de victoire</li>
+                        <li data-i18n="proj-feat-flow-p2">Génération périodique des pastilles (<code>Spwaner</code>)
+                            selon l'intervalle défini et le niveau de difficulté actif</li>
+                        <li data-i18n="proj-feat-flow-p3">Suspension synchronisée du mouvement, du spawn et de la
+                            lecture FMOD lors de l'ouverture du menu pause</li>
+                    </ul>
+                </div>
+                <figure class="contribution-media">
+                    <img src="assets/images/RythmeProject/5.png" alt="Capture du système de spawn et du menu pause" loading="lazy">
+                    <figcaption data-i18n="proj-feat-flow-caption">Gestion du flux de jeu et de la pause</figcaption>
+                </figure>
+            </article>
+
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
